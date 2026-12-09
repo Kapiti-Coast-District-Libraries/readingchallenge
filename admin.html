@@ -11,14 +11,14 @@
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
   <script src="./config.js"></script>
-  <script type="module" crossorigin src="./assets/admin-CqpPLMRQ.js"></script>
+  <script type="module" crossorigin src="./assets/admin-B05Vw_9F.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-WkwZ5CU-.js">
   <link rel="modulepreload" crossorigin href="./assets/config-C-8DPd02.js">
   <link rel="modulepreload" crossorigin href="./assets/events-BqkMwy_m.js">
   <link rel="modulepreload" crossorigin href="./assets/qrcode-CUGuOImf.js">
   <link rel="modulepreload" crossorigin href="./assets/island-geo-BVX2xn_M.js">
   <link rel="stylesheet" crossorigin href="./assets/config-CtiUgoFC.css">
-  <link rel="stylesheet" crossorigin href="./assets/admin-DRdm-w-b.css">
+  <link rel="stylesheet" crossorigin href="./assets/admin-_r1GCREj.css">
 </head>
 <body class="admin">
   <header class="staff-header no-print">
@@ -320,9 +320,15 @@
             <h3>All readers</h3>
             <input id="readerSearch" type="search" placeholder="Search name or note…" autocomplete="off" aria-label="Search readers" />
           </div>
+          <!-- Tick readers, then delete them all at once (their tags stop working). -->
+          <div id="readerPicked" class="picked-bar hidden" role="status">
+            <strong id="readerPickedCount"></strong>
+            <button id="readerDeletePicked" class="btn btn-small btn-danger" type="button">Delete selected…</button>
+            <button id="readerClearPicked" class="btn btn-small btn-ghost" type="button">Clear</button>
+          </div>
           <div class="table-wrap">
             <table id="readersTable" class="table">
-              <thead><tr><th>Name</th><th>Note</th><th class="num">Minutes</th><th>Last read</th><th>Created</th><th><span class="sr-only">Actions</span></th></tr></thead>
+              <thead><tr><th class="pick"><input id="readerPickAll" type="checkbox" aria-label="Select every reader shown" /></th><th>Name</th><th>Note</th><th class="num">Minutes</th><th>Last read</th><th>Created</th><th><span class="sr-only">Actions</span></th></tr></thead>
               <tbody></tbody>
             </table>
           </div>
